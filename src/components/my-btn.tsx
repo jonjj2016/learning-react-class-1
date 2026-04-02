@@ -1,5 +1,3 @@
-import React from 'react'
-
 const MyBtn = ({ callback, btnText, type }: any) => {
   const style = {
     backgroundColor:

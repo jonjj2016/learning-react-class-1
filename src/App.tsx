@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import UseStateComponent from './components/use-state-component'
 
 const App = () => {
   console.log('Parent rendered')
@@ -10,10 +9,6 @@ const App = () => {
   })
 
   const onIncrementAge = () => {
-    // let newAge = state.age + 1
-    // state.age = newAge
-    // console.log(state)
-
     setState({ ...state, age: state.age + 1 })
   }
 
